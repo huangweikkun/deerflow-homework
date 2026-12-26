@@ -1,0 +1,70 @@
+{
+  "goal": "帮我选一个企业知识库 RAG 方案，写一份调研报告。",
+  "scope": {
+    "candidates": [],
+    "scenario": null,
+    "cutoff": null,
+    "local_priority": false
+  },
+  "dimensions": [
+    {
+      "name": "效果",
+      "question": "固定版本资料描述了何种检索能力，哪些业务指标尚未实测？",
+      "section": "效果分析"
+    },
+    {
+      "name": "部署",
+      "question": "各候选的安装与运行依赖是什么，本地部署还需满足哪些条件",
+      "section": "部署分析"
+    },
+    {
+      "name": "成本",
+      "question": "成本测算还缺少哪些输入（单价、规模、周期），现有资料能否支持比较？",
+      "section": "成本分析"
+    },
+    {
+      "name": "维护",
+      "question": "升级与索引重建等维护差异是什么，依据哪些原文定位？",
+      "section": "维护分析"
+    },
+    {
+      "name": "权限",
+      "question": "权限相关主张由哪些来源支持，哪些隔离条件尚未验证？",
+      "section": "权限分析"
+    }
+  ],
+  "sources": [
+    {
+      "dimension": "效果",
+      "requirement": "固定版本资料描述了何种检索能力，哪些业务指标尚未实测？"
+    },
+    {
+      "dimension": "部署",
+      "requirement": "各候选的安装与运行依赖是什么，本地部署还需满足哪些条件"
+    },
+    {
+      "dimension": "成本",
+      "requirement": "成本测算还缺少哪些输入（单价、规模、周期），现有资料能否支持比较？"
+    },
+    {
+      "dimension": "维护",
+      "requirement": "升级与索引重建等维护差异是什么，依据哪些原文定位？"
+    },
+    {
+      "dimension": "权限",
+      "requirement": "权限相关主张由哪些来源支持，哪些隔离条件尚未验证？"
+    }
+  ],
+  "deliverables": [
+    "研究报告"
+  ],
+  "assumptions": [
+    "报告长度暂定为教学短报告。"
+  ],
+  "open_questions": [
+    "请确认 candidates，该条件会改变研究范围。",
+    "请确认 scenario，该条件会改变研究范围。",
+    "请确认 cutoff，该条件会改变研究范围。"
+  ],
+  "status": "needs_clarification"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "hard_checks_passed": false,
+  "errors": [
+    "claim_01 缺少对象版本与适用条件",
+    "缺少统一研究结果"
+  ],
+  "structural_score": 8,
+  "max_structural_score": 9,
+  "score_meaning": "三个主张各有条件、理由、证据三项结构；不是语义正确率或模型评分。",
+  "human_review": "pending",
+  "semantic_score": null
+}

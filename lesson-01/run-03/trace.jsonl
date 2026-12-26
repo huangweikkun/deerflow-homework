@@ -1,0 +1,3 @@
+{"run_id": "course-ed5950dbfaa24dfabf67b0c2a7805ff2", "at": "2026-12-26T02:17:07.924539+00:00", "event": "run_started", "mode": "offline", "scenario": "normal"}
+{"run_id": "course-ed5950dbfaa24dfabf67b0c2a7805ff2", "at": "2026-12-26T02:17:07.925157+00:00", "event": "plan_completed", "status": "ready", "dimension_count": 5}
+{"run_id": "course-ed5950dbfaa24dfabf67b0c2a7805ff2", "at": "2026-12-26T02:17:07.925446+00:00", "event": "run_finished", "status": "completed", "stop_reason": null}

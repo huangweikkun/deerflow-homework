@@ -1,0 +1,4 @@
+{
+  "type": "ValueError",
+  "message": "Skill 条件门控：缺少 conditions claim_01"
+}

@@ -1,0 +1,75 @@
+{
+  "run_id": "course-ed5950dbfaa24dfabf67b0c2a7805ff2",
+  "started_at": "2026-12-26T02:17:07.922354+00:00",
+  "status": "completed",
+  "case_id": "changed",
+  "input_hash": "7cc8886a4be47a51744477d13a5c869190b2c7555ab3de45e0fe4a83e363e3b3",
+  "mode": "offline",
+  "scenario": "normal",
+  "fixture_version": "rag-research-fixtures-1.0",
+  "fixture_hash": "936d046f6b8a75e1c86984209ad78e6835ad982166977edf76818164c1283d3b",
+  "skill_hash": "2f19a6a38dca052529905bde590a25b9a50bee4d49f4ac01709fe28f28c37e89",
+  "skill_policy": {
+    "critical_fields": [
+      "candidates",
+      "scenario",
+      "cutoff"
+    ],
+    "dimensions": [
+      {
+        "name": "效果",
+        "question": "固定版本资料描述了何种检索能力，哪些业务指标尚未实测？",
+        "section": "效果分析"
+      },
+      {
+        "name": "部署",
+        "question": "各候选的安装与运行依赖是什么，本地部署还需满足哪些条件",
+        "section": "部署分析"
+      },
+      {
+        "name": "成本",
+        "question": "成本测算还缺少哪些输入（单价、规模、周期），现有资料能否支持比较？",
+        "section": "成本分析"
+      },
+      {
+        "name": "维护",
+        "question": "升级与索引重建等维护差异是什么，依据哪些原文定位？",
+        "section": "维护分析"
+      },
+      {
+        "name": "权限",
+        "question": "权限相关主张由哪些来源支持，哪些隔离条件尚未验证？",
+        "section": "权限分析"
+      }
+    ],
+    "propagate_constraints": true,
+    "require_conditions": false
+  },
+  "mapping_hash": "87e04387cb08a1ead39e57bd51d21d5cf462967cd0157a1419f15677ee3c6ee2",
+  "claims_hash": null,
+  "engine_hash": "121b5d986d4f6c42f59fe031407006d020b96dba5343600ed700b4469c33c567",
+  "runtime_config": {
+    "controlled_budget_tokens": 80,
+    "controlled_timeout_seconds": 2,
+    "offline_workers": 2,
+    "note": "课程受控测试参数，不是 DeerFlow 默认值，也不控制真实模型账单。"
+  },
+  "runtime_config_hash": "e7c5af1c783892d9448b2ecfc91b14631775bab28c3bc6ee38903596f9143b3d",
+  "model_config": {
+    "provider": null,
+    "model": null,
+    "engine": "deterministic-course-workflow"
+  },
+  "deerflow_reference_commit": "60f4349115b3e49423da544c23ffdccaf56d8bb2",
+  "elapsed_seconds": 0.003163082990795374,
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "provider_calls": 0,
+    "measurement": "not_applicable_no_llm_calls"
+  },
+  "stop_reason": null,
+  "upstream_runs": [],
+  "finished_at": "2026-12-26T02:17:07.925244+00:00"
+}
